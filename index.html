@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader">
+    <h2>TechNova</h2>
+    <p>Loading...</p>
+</div>
+
+<header>
+    <nav class="navbar">
+        
+        <button id="menuToggle" class="menu-toggle">☰</button>
+        <h2 class="logo">TechNova.</h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle">
+    🌙 Dark Mode
+</button>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>We Build Digital Solutions<br>
+        For Your Business</h1>
+
+        <p>Grow your business with modern websites,
+        creative designs and smart technology.</p>
+
+        <a href="#contact" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About TechNova</h2>
+    <p>We help businesses grow through technology,
+    innovation and professional digital solutions.</p>
+</section>
+
+<section id="services" class="reveal">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Professional and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>App Development</h3>
+            <p>Modern mobile application solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>Grow your brand online.</p>
+        </div>
+    </div>
+</section>
+<section id="portfolio" class="reveal">
+    <h2>Our Portfolio</h2>
+
+    <p>Check out some of our recent projects.</p>
+
+    <div class="portfolio-container">
+
+        <div class="project-card">
+            <div class="project-image">🌐</div>
+            <h3>Business Website</h3>
+            <p>Modern website for business growth.</p>
+            <button class="project-btn">View Project</button>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">🛒</div>
+            <h3>E-commerce Website</h3>
+            <p>Online shopping website with products.</p>
+            <button class="project-btn">View Project</button>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">📊</div>
+            <h3>Admin Dashboard</h3>
+            <p>Business data management system.</p>
+            <button class="project-btn">View Project</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <p>Contact us for your business needs.</p>
+
+   <form id="contactForm" action="/contact" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Enter Your Name"
+            required
+            minlength="3"
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Your Email"
+            required
+        >
+
+        <input
+            type="tel"
+            name="phone"
+            placeholder="Enter Your Phone"
+            required
+            pattern="[0-9]{10}"
+        >
+
+        <textarea
+        id="message"
+            name="message"
+            placeholder="Write Your Message"
+            required
+            minlength="10"
+        ></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+</section>
+
+<footer>
+    <h3>TechNova</h3>
+    <p>Building Digital Solutions for Your Business.</p>
+    <div class="social-links">
+    <a href="https://instagram.com/">Instagram</a>
+    <a href="https://facebook.com/">Facebook</a>
+    <a href="https://wa.me/">WhatsApp</a>
+</div>
+    <p>© 2026 TechNova. All Rights Reserved.</p>
+</footer>
+
+<button id="backToTop">⬆ Top</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
